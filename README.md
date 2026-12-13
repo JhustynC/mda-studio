@@ -1,12 +1,25 @@
 # MDA Studio
 
-Proyecto de interciclo de Nuevos Paradigmas de Programación. Genera aplicaciones web autónomas desde modelos. Puedes crear procesos con formularios y transiciones por rol, o catálogos CRUD con altas, consulta, edición y eliminación. Incluye Gestión de laboratorio, Préstamos de laboratorio, Compras institucionales e Inventario de laboratorio.
+Editor y generador de aplicaciones web a partir de modelos. Define un proceso con formularios y transiciones por rol, o un catálogo CRUD. El Studio transforma el modelo y genera un HTML autónomo que puedes abrir en tu navegador.
+
+**Proyecto académico · Desarrollo dirigido por modelos · JavaScript · HTML autónomo**
 
 ## Abrir la demostración
 
-Clona el repositorio o descárgalo como ZIP y extráelo. Abre [generado/index.html](generado/index.html) con Edge o Chrome desde tu equipo. El HTML ya incluye el compilador y las plantillas, así que puedes probar el Studio sin instalar dependencias ni iniciar un servidor. Para ver la integración completa, abre [Gestión de laboratorio](generado/gestion-laboratorio.html). También puedes ejecutar los ejemplos de [Inventario](generado/inventario.html), [Préstamos](generado/prestamos-lab.html) y [Compras](generado/compras-institucionales.html).
+1. [Descarga el proyecto como ZIP](https://github.com/JhustynC/mda-studio/archive/refs/heads/main.zip) y extráelo.
+2. Abre `generado/index.html` en Chrome o Edge. El archivo incluye el compilador y las plantillas, por lo que puedes recorrer la demo sin instalar dependencias ni iniciar un servidor.
+3. En el Studio, selecciona **Proyectos → Gestión de laboratorio → Validar y ver PIM → Ver PSM → Generar aplicación**.
 
-Dentro del Studio, abre **Proyectos → Gestión de laboratorio → Validar y ver PIM → Ver PSM → Generar aplicación**. La vista previa inicia vacía. Puedes cargar los registros de prueba desde **Gestionar datos → Restaurar copia JSON** con la [copia de Gestión de laboratorio](models/gestion-laboratorio.demo.db.json).
+| Ejemplo | Qué verás | Archivo en el ZIP |
+| --- | --- | --- |
+| Gestión de laboratorio | El recorrido completo desde el modelo hasta la aplicación generada. | [`gestion-laboratorio.html`](generado/gestion-laboratorio.html) |
+| Préstamos de laboratorio | Formularios y transiciones de un proceso de préstamo. | [`prestamos-lab.html`](generado/prestamos-lab.html) |
+| Inventario | Un catálogo CRUD generado desde un modelo. | [`inventario.html`](generado/inventario.html) |
+| Compras institucionales | Una demostración avanzada de proceso con roles. | [`compras-institucionales.html`](generado/compras-institucionales.html) |
+
+Para poblar la vista previa de Gestión de laboratorio, usa **Gestionar datos → Restaurar copia JSON** con los [datos de prueba incluidos](models/gestion-laboratorio.demo.db.json).
+
+## Regenerar el Studio
 
 Para regenerar desde PowerShell en la carpeta del proyecto, usa Node.js 22 o posterior. Instala las dependencias de compilación con `npm ci` la primera vez. El HTML que se entrega ya incluye CodeMirror y se puede abrir sin conexión.
 
